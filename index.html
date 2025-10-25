@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buxexa Barbearia | Estilo é atitude</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- Header fixo -->
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-cut"></i>
+                <span>Buxexa Barbearia</span>
+            </div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#produtos" class="nav-link">Produtos</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+                <button class="btn-primary">Agendar Corte</button>
+            </nav>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Hero (Início) -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Estilo é atitude.</h1>
+            <p>Cortes masculinos, pratas, roupas e tudo o que realça sua presença.</p>
+            <button class="btn-hero">Agendar Agora</button>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Corte Degradê</h3>
+                    <p>Transição perfeita entre os fios para um visual moderno e estiloso.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Barba Completa</h3>
+                    <p>Modelagem, hidratação e acabamento para uma barba impecável.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Navalhado & Zero</h3>
+                    <p>Técnica precisa para cortes rentes e definidos com navalha.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Design de Sobrancelhas</h3>
+                    <p>Harmonização facial através do design preciso das sobrancelhas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Produtos -->
+    <section id="produtos" class="products">
+        <div class="container">
+            <h2 class="section-title">Nossos Produtos</h2>
+            
+            <!-- Categoria: Roupas e Estilo -->
+            <div class="product-category">
+                <h3>Roupas e Estilo</h3>
+                <div class="slider-container">
+                    <div class="product-slider">
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x300/1a1a1a/f5f5f5?text=Camiseta+Buxexa" alt="Camiseta Buxexa">
+                            </div>
+                            <h4>Camiseta Buxexa</h4>
+                            <p class="price">R$ 79,90</p>
+                            <button class="btn-secondary">Saiba mais</button>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x300/1a1a1a/f5f5f5?text=Moletom+Premium" alt="Moletom Premium">
+                            </div>
+                            <h4>Moletom Premium</h4>
+                            <p class="price">R$ 149,90</p>
+                            <button class="btn-secondary">Saiba mais</button>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x300/1a1a1a/f5f5f5?text=Boné+Estiloso" alt="Boné Estiloso">
+                            </div>
+                            <h4>Boné Estiloso</h4>
+                            <p class="price">R$ 59,90</p>
+                            <button class="btn-secondary">Saiba mais</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Categoria: Perfumes e Acessórios -->
+            <div class="product-category">
+                <h3>Perfumes e Acessórios</h3>
+                <div class="slider-container">
+                    <div class="product-slider">
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x300/1a1a1a/f5f5f5?text=Perfume+Masculino" alt="Perfume Masculino">
+                            </div>
+                            <h4>Perfume Masculino</h4>
+                            <p class="price">R$ 129,90</p>
+                            <button class="btn-secondary">Saiba mais</button>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x300/1a1a1a/f5f5f5?text=Óculos+de+Sol" alt="Óculos de Sol">
+                            </div>
+                            <h4>Óculos de Sol</h4>
+                            <p class="price">R$ 199,90</p>
+                            <button class="btn-secondary">Saiba mais</button>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x300/1a1a1a/f5f5f5?text=Relógio+Estilo" alt="Relógio Estilo">
+                            </div>
+                            <h4>Relógio Estilo</h4>
+                            <p class="price">R$ 249,90</p>
+                            <button class="btn-secondary">Saiba mais</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Categoria: Pratas e Eletrônicos -->
+            <div class="product-category">
+                <h3>Pratas e Eletrônicos</h3>
+                <div class="slider-container">
+                    <div class="product-slider">
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x300/1a1a1a/f5f5f5?text=Corrente+Prata" alt="Corrente de Prata">
+                            </div>
+                            <h4>Corrente de Prata</h4>
+                            <p class="price">R$ 299,90</p>
+                            <button class="btn-secondary">Saiba mais</button>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x300/1a1a1a/f5f5f5?text=Pulseira+Prata" alt="Pulseira de Prata">
+                            </div>
+                            <h4>Pulseira de Prata</h4>
+                            <p class="price">R$ 179,90</p>
+                            <button class="btn-secondary">Saiba mais</button>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x300/1a1a1a/f5f5f5?text=Fones+Bluetooth" alt="Fones Bluetooth">
+                            </div>
+                            <h4>Fones Bluetooth</h4>
+                            <p class="price">R$ 159,90</p>
+                            <button class="btn-secondary">Saiba mais</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Depoimentos -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">O Que Nossos Clientes Dizem</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Melhor barbearia da região! Sempre saio satisfeito com o corte e o atendimento."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Carlos Silva</h4>
+                        <span>Cliente há 2 anos</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Além dos cortes impecáveis, adquiri uma corrente de prata linda. Qualidade excelente!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Ricardo Santos</h4>
+                        <span>Cliente há 1 ano</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Ambiente moderno, profissionais qualificados e produtos de primeira. Recomendo!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>André Oliveira</h4>
+                        <span>Cliente há 6 meses</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Visite Nossa Barbearia</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Rua Estilo Masculino, 123 - Centro, São Paulo - SP</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>(11) 9999-8888</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <p>Segunda a Sábado: 9h às 20h</p>
+                    </div>
+                    <a href="https://wa.me/551199998888" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        Fale no WhatsApp
+                    </a>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.097825714246!2d-46.65390558440603!3d-23.56356706764216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1649096261687!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 class="footer-title">Sobre a Buxexa Barbearia</h3>
+                    <div class="footer-content-inner">
+                        <p>Na Buxexa Barbearia, o estilo não se corta — se constrói. Há mais de 5 anos oferecendo serviços e produtos de qualidade para homens que valorizam sua aparência e estilo.</p>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Contato</h3>
+                    <div class="footer-content-inner">
+                        <p><i class="fas fa-map-marker-alt"></i> Rua Estilo Masculino, 123 - Centro, SP</p>
+                        <p><i class="fas fa-phone"></i> (11) 9999-8888</p>
+                        <p><i class="fas fa-envelope"></i> contato@buxexa.com.br</p>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Links Rápidos</h3>
+                    <div class="footer-content-inner">
+                        <ul>
+                            <li><a href="#inicio">Início</a></li>
+                            <li><a href="#servicos">Serviços</a></li>
+                            <li><a href="#produtos">Produtos</a></li>
+                            <li><a href="#contato">Contato</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Redes Sociais</h3>
+                    <div class="footer-content-inner">
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Buxexa Barbearia. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="scriptresponsive.js"></script>
+</body>
+</html>
